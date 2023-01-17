@@ -87,7 +87,7 @@ OS build | 17763
 
 ### Asennetut roolit
 
-Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
+Kone on metsän toinen kontrolleri. Siinä on seuraavat roolit
 
 1. Active Directory Domain Services
 2. Domain Name Services
