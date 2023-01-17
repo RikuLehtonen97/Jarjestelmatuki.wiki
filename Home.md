@@ -19,7 +19,15 @@ Levytila | 60 GB
 Verkkokortti | Host only (VMnet2)
 
 Käyttöjärjestelmänä on Microsoft Windows server 2022 Standard.
-
+| Asetus | Arvo |
+|---|---|
+Edition	Windows Server 2022 Standard |
+Version | 21H2
+Installed on | ‎10.‎1.‎2023
+OS build | 20348.825
 
 
 ## JDAD2
+
+| Asetus | Arvo |
+|---|---|
