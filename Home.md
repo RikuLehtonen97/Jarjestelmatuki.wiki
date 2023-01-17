@@ -22,7 +22,7 @@ Käyttöjärjestelmänä on Microsoft Windows server 2022 Standard.
 
 | Asetus | Arvo |
 |---|---|
-Edition	Windows Server 2022 Standard |
+Edition | Windows Server 2022 Standard |
 Version | 21H2
 Installed on | ‎10.‎1.‎2023
 OS build | 20348.825
@@ -81,7 +81,7 @@ Käyttöjärjestelmänä on Microsoft Windows server 2019 Standard.
 
 | Asetus | Arvo |
 |---|---|
-Edition	Windows Server 2019 Standard |
+Edition | Windows Server 2019 Standard |
 Version | 10.0.17763
 OS build | 17763
 
