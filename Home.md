@@ -7,7 +7,7 @@ Palveliment on toteutetty virtualisoidun **VMWare** -alustalle. Sen rakenne on s
 
 ## JDAD1
 
-Järjestelmän ensimmäinen hakemistopalvelin on nimeltään _jdad1.sysmaintenance.intra_ ja sillä on kiinteä ip-osoite `192.168.192.10`
+Järjestelmän ensimmäinen hakemistopalvelin on nimeltään _JDAD1.sysmaintenance.intra_ ja sillä on kiinteä ip-osoite `192.168.192.10`
 
 Laiteasetukset ilmenevät seuraavasta taulukosta:
 
@@ -17,6 +17,9 @@ Keskusmuisti | 4 GB
 Ytimet | 4
 Levytila | 60 GB
 Verkkokortti | Host only (VMnet2)
+
+Käyttöjärjestelmänä on Microsoft Windows server 2022 Standard.
+
+
+
 ## JDAD2
-
-
