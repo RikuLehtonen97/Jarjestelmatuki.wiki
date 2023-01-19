@@ -55,8 +55,12 @@ Install-ADDSForest `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
 ```
+AD:n palautuksen salasana:Q2werty
 
 AD-asennus luo myös DNS-Palvelimen siihen lisätään **forwarer**-asetukset luokan DNS-palvelimiin
+
+Forwarder-Palvelimina toimivat Rasekon sisäiset DNS-palvelimet:
+
 | DNS osoitteet ||
 |---|---|
 | Koulu Labra | 10.66.0.2 |
@@ -92,3 +96,12 @@ Kone on metsän toinen kontrolleri. Siinä on seuraavat roolit
 1. Active Directory Domain Services
 2. Domain Name Services
 3. Dynamic Host Configuration Services
+
+AD-asennus luo myös DNS-Palvelimen siihen lisätään **forwarer**-asetukset luokan DNS-palvelimiin
+
+Forwarder-Palvelimina toimivat Rasekon sisäiset DNS-palvelimet:
+
+| DNS osoitteet ||
+|---|---|
+| Koulu Labra | 10.66.0.2 |
+|| 10.66.0.3 |
