@@ -66,7 +66,7 @@ Forwarder-Palvelimina toimivat Rasekon sisäiset DNS-palvelimet:
 | Koulu Labra | 10.66.0.2 |
 || 10.66.0.3 |
 
-
+DNS vyöhykkeet ovat seuraavat:
 
 
 
