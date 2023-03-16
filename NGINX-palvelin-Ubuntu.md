@@ -90,3 +90,10 @@ Linux Mint 21 -versio vaatii paketin asentamisen lataamalla asennustiedoston eri
 Latauksen jälkeen se asennetaan komennolla sudo apt-get install ./webmin_2.013_all.deb
 
 Debian koneeseen webmin asennetaan root-käyttäjänä seuraavasti:
+
+```
+apt-get install curl
+curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
+sh setup-repos.sh
+apt-get install webmin
+```
