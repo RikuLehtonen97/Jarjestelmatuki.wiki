@@ -74,3 +74,11 @@ Kuormituksen tasausta varten luotiin 2 kpl Apache 2 -webpalvelimia. Ensimmäises
 
 Palvelin | Hakemisto tai tiedosto | Polku
 -- | -- | --
+www1 | www root | var/www/html
+www1 | geo-hakemisto | var/www/html/geo
+www1 | apache2.conf | /etc/apache2/apache2.conf
+www1 | port.conf | /etc/apache2/port.conf
+www2 | www root | var/www/html
+www2 | geo-hakemisto | var/www/html/geo
+www2 | apache2.conf | /etc/apache2/apache2.conf
+www2 | port.conf | /etc/apache2/port.conf
