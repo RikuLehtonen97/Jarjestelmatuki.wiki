@@ -3,12 +3,6 @@ Docker on virtualisointialusta sevellusvirtualisointiin. Sitä käytetään ylee
 
 Asennus ohjeet: https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/?utm_content=cmp-true
 
-## Docker -komennot
-Docker -virtualisointi tehdään Docker image:n avulla. Sen voi luoda itse ohjelmointiympäristössä tai ladata valmiin  sovelluksen sopivasta repositoriost. Yleiseen käytöön tarkoitettuja image-tiedostoja voi ladata dockershub:ista. Dockeria varten on tehty joukko graafisia käyttöliittymiä, mutta yleensä lataus ja docker-kontin luominen tehdään komentoriviltä
-
-Tärkeimmät komennot löytyvät seuraavasta kuvasta:
-![docker komennot](https://raw.githubusercontent.com/sangam14/dockercheatsheets/master/dockercheatsheet8.png)
-
 ```
 sudo apt update
 sudo apt -y install apt-transport-https ca-certificates curl software-properties-common
@@ -31,3 +25,9 @@ docker run --rm -it  --name test alpine:latest /bin/sh
 cat /etc/os-release
 exit
 ```
+
+## Docker -komennot
+Docker -virtualisointi tehdään Docker image:n avulla. Sen voi luoda itse ohjelmointiympäristössä tai ladata valmiin  sovelluksen sopivasta repositoriost. Yleiseen käytöön tarkoitettuja image-tiedostoja voi ladata dockershub:ista. Dockeria varten on tehty joukko graafisia käyttöliittymiä, mutta yleensä lataus ja docker-kontin luominen tehdään komentoriviltä
+
+Tärkeimmät komennot löytyvät seuraavasta kuvasta:
+![docker komennot](https://raw.githubusercontent.com/sangam14/dockercheatsheets/master/dockercheatsheet8.png)
