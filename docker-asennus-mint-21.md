@@ -47,7 +47,7 @@ docker `start` `containerID` ja docker `stop` `containerID`
 ```
 docker stop `container ID`
 docker commit `container ID` `new container ID`
-docker run -p (from9000) 9001:8080 -td `new container ID`
+docker run -p (from 9000) 9001:8080 -td `new container ID`
 
 docker rm -f `old container ID`
 ```
