@@ -41,4 +41,11 @@ Trilium Notes -palvelimen image asennetaan komennolla `docker pull zadam/trilium
 Siitä luodaan kontti komennolla docker run -p 9000:8080 zadam/trilium
 
 ### Käynnistys ja sammutus
-docker `start` `docker ID` ja docker `stop` `docker ID`
+docker `start` `containerID` ja docker `stop` `containerID`
+
+### porttien vaihto valmiiseen containeriin
+docker stop `container ID`
+docker commit `container ID` `new container ID`
+docker run -p (from9000) 9001:8080 -td `new container ID`
+
+docker rm -f `old container ID`
