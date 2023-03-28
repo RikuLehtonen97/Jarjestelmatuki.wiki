@@ -44,7 +44,7 @@ Siitä luodaan kontti komennolla docker run -p 9000:8080 zadam/trilium
 docker `start` `containerID` ja docker `stop` `containerID`
 
 ### porttien vaihto valmiiseen containeriin
-docker stop `container ID`
+docker stop `container ID` 
 docker commit `container ID` `new container ID`
 docker run -p (from9000) 9001:8080 -td `new container ID`
 
