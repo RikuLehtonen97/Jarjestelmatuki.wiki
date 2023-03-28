@@ -64,8 +64,14 @@ http {
 		location /map {
 			proxy_pass http://backendserver/geo;
 		}
-                location /geo {
+                #www3 tomcat
+		location /geo {
 			proxy_pass http://192.168.192.75:8080/geoserver;
+ 		}
+		#ww2 dockerized trilium server
+		location /notes {
+			proxy_pass http://192.168.192.70:9000;
+		}
 	}
 }
 ```
