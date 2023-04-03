@@ -3,7 +3,7 @@
 Palveliment on toteutetty virtualisoidun **VMWare** -alustalle. Sen rakenne on seuraava
 
 
-![JD verkko](https://user-images.githubusercontent.com/111054044/212891769-10debe69-3003-4a44-9ddf-cfde284aa090.png)
+![JD verkko](https://github.com/RikuLehtonen97/Jarjestelmatuki/blob/main/JD%20verkko.png?raw=true)
 
 ## JDAD1
 
