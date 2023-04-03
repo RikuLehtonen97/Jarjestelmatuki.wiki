@@ -1,4 +1,4 @@
-#Microsoft SQL Server Standard
+# Microsoft SQL Server Standard
 Järjestelmään lisättiin Windows 2022-palvelin, johon asennettiin SQL Server Standard 2019. Asennushakemistot ilmenevät seuraavasta taulukosta:
 
 Hakemisto | Käyttötarkoitus
