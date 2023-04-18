@@ -12,7 +12,7 @@ C:\'Program Files\Microsoft SQL Server'MSAS15.MSSQLSERVER\OLAP\Backup | Analysis
 SQL Server -palveluita varten luotiin AD:n hakemistopalveluun seuraavat käyttäjätunnukset, joiden salasana on Q2werty
 
 | -- |
-SQL Agent |
+| SQL Agent |
 SQL Analysis Service |
 SQL Integration Service |
 SQL Reporting Service |
