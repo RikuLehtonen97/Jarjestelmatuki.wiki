@@ -12,11 +12,11 @@ C:\'Program Files\Microsoft SQL Server'MSAS15.MSSQLSERVER\OLAP\Backup | Analysis
 SQL Server -palveluita varten luotiin AD:n hakemistopalveluun seuraavat käyttäjätunnukset, joiden salasana on Q2werty
 
 
--SQL Agent
--SQL Analysis Service
--SQL Integration Service
--SQL Reporting Service
--SQL Server Service
+* 1. -SQL Agent
+* 1. -SQL Analysis Service
+* 1. -SQL Integration Service
+* 1. -SQL Reporting Service
+* 1. -SQL Server Service
 
 Named Pipes otettiin käyttöön. Koneelle määriteltiin kiinteä IP-osoite `192.168.192.55`. Palvelin käyttää TCP-oletusporttia `1433` ja palomuuriin lisättiin sisääntulevan liikenteen sääntö SQL Server, joka sallii liikenteen kaikista lähiverkon `192.168.192.0/24` osoitteista.
 
