@@ -69,7 +69,7 @@ REVERT;
 -- Palataan takaisin pääkäyttäjäksi
 REVERT;
 
-```sql
+```
 
 ##SQL Server mahdollistaa käyttöoikeuksien myöntämisen lukuisilla eri tavoilla ja niiden yhdistelmillä. Seuraavassa taulukossa on tärkeimmät termit
 
