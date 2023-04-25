@@ -67,7 +67,8 @@ SELECT SUSER_NAME(), USER_NAME();
 REVERT;
 
 -- Palataan takaisin pääkäyttäjäksi
-REVERT;```
+REVERT;
+```
 
 ##SQL Server mahdollistaa käyttöoikeuksien myöntämisen lukuisilla eri tavoilla ja niiden yhdistelmillä. Seuraavassa taulukossa on tärkeimmät termit
 
