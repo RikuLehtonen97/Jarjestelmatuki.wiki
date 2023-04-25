@@ -68,3 +68,18 @@ REVERT;
 
 -- Palataan takaisin pääkäyttäjäksi
 REVERT;
+
+##SQL Server mahdollistaa käyttöoikeuksien myöntämisen lukuisilla eri tavoilla ja niiden yhdistelmillä. Seuraavassa taulukossa on tärkeimmät termit
+
+Termi | Selitys
+-- | --
+Principal | Entiteetti, jolle annetaan käyttöoikeuksia
+Securable | Tietokantobjekti jota käyttöoikudet koskevat
+Login | Tietokantapalvelintason (instance) käyttäjätunnus
+User | Tietokantatason (database) käyttäjätunnus
+Server role | Palvelintason (instance) käyttäjäryhmä
+Database role | Tietokantatason (database) käyttäjäryhmä
+Owner | Käyttäjä tai käyttäjäryhmä, jolla on täydet oikeudet entiteetin tai objektin muokkaamiseen
+Schema | Nimi-avaruus (skeema), johon tietokantobjekteja tallennetaan
+
+<p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px !important; color: rgb(230, 237, 243); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Yleisesti ottaen helpoin tapa hallita tietokannan käyttöoikeuksia on sijoittaa tietokantaobjektit (taulut, näkymät jne.) käyttöoikeustarpeiden mukaan luotuihin erillisiin nimiavaruuksiin (skeemoihin). Sen jälkeen luodaan rooli, jolle annetaan tarvittavat oikeudet koko skeemaan. Esimerkiksi luodaan skeema<span> </span><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: var(--color-neutral-muted); border-radius: 6px;">palkkahallinto</code><span> </span>ja luodaan sinne taulut ja näkymät luottamuksellisista palkanlaskentatiedoista. Luodaan tietoja tarvitseville henkilöille tietokantatason rooli<span> </span><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; padding: 0.2em 0.4em; margin: 0px; white-space: break-spaces; background-color: var(--color-neutral-muted); border-radius: 6px;">palkat</code><span> </span>ja annetaan sille tarvittavat oikeudet. Liitetään tarvittavat hallinnon käyttäjätunnukset tähän rooliin. Yksittäisille henkilöille voidaan myöntää lisäoikeuksia, kuten tietojen poisto-oikeudet.</p><!--EndFragment-->
